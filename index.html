@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>موقعي الشخصي</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="card">
+
+        <h1>أهلاً بيك في موقعي 👋</h1>
+
+        <h2>أنا [اكتب اسمك هنا]</h2>
+
+        <h3>عنّي 👨‍💻</h3>
+
+        <p>
+            أنا بتعلم برمجة وتطوير مواقع الويب،
+            وده أول موقع بعمله بنفسي.
+        </p>
+
+        <h3>مهاراتي 🧑‍💻</h3>
+
+        <div class="skills">
+            <div class="skill">🌐 HTML</div>
+            <div class="skill">🎨 CSS</div>
+            <div class="skill">⚡ JavaScript</div>
+        </div>
+
+        <button onclick="sayHello()">اضغط هنا 👆</button>
+
+        <p id="message"></p>
+
+        <input
+            type="text"
+            id="nameInput"
+            placeholder="اكتب اسمك هنا"
+        >
+
+        <button onclick="welcomeUser()">دخول 👋</button>
+
+        <button onclick="clearData()">مسح 🗑️</button>
+
+        <button onclick="toggleDarkMode()">🌙 الوضع الليلي</button>
+
+        <p id="welcomeMessage"></p>
+
+        <h3>تواصل معي 📩</h3>
+
+        <input
+            type="email"
+            id="emailInput"
+            placeholder="اكتب بريدك الإلكتروني"
+        >
+
+        <textarea
+            id="contactMessage"
+            placeholder="اكتب رسالتك هنا"
+        ></textarea>
+
+        <button onclick="sendMessage()">إرسال 📤</button>
+
+        <p id="sendResult"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

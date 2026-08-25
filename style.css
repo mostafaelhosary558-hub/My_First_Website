@@ -1,0 +1,231 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(135deg, #e0f2ff, #ffffff);
+}
+
+.card {
+    width: 85%;
+    max-width: 500px;
+
+    padding: 35px;
+
+    text-align: center;
+
+    background: white;
+
+    border-radius: 20px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+
+    animation: fadeIn 2s ease;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #444;
+    font-size: 28px;
+    margin-top: 10px;
+}
+
+h3 {
+    color: darkblue;
+    font-size: 24px;
+    margin-top: 30px;
+}
+
+p {
+    color: #666;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.skills {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+
+    margin: 20px 0;
+}
+
+.skill {
+    background-color: #eee;
+
+    padding: 12px 18px;
+
+    border-radius: 10px;
+
+    font-weight: bold;
+
+    transition: transform 0.2s;
+}
+
+.skill:hover {
+    transform: translateY(-5px);
+}
+
+button {
+    background-color: darkblue;
+
+    color: white;
+
+    border: none;
+
+    padding: 12px 25px;
+
+    margin: 5px;
+
+    border-radius: 8px;
+
+    font-size: 17px;
+
+    cursor: pointer;
+
+    transition: transform 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+input {
+    width: 85%;
+
+    padding: 12px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 8px;
+
+    font-size: 16px;
+
+    margin: 10px;
+
+    text-align: center;
+
+    box-sizing: border-box;
+}
+
+textarea {
+    width: 85%;
+
+    height: 100px;
+
+    padding: 12px;
+
+    margin: 10px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 8px;
+
+    font-size: 16px;
+
+    resize: vertical;
+
+    box-sizing: border-box;
+}
+
+#welcomeMessage,
+#sendResult {
+    font-size: 20px;
+
+    font-weight: bold;
+
+    margin-top: 15px;
+}
+
+/* الحركة */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* الوضع الليلي */
+
+.dark-mode {
+    background: #181818;
+}
+
+.dark-mode .card {
+    background: #242424;
+}
+
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3 {
+    color: #d6d6d6;
+}
+
+.dark-mode p {
+    color: #cccccc;
+}
+
+.dark-mode .skill {
+    background: #333333;
+    color: #dddddd;
+}
+
+.dark-mode input,
+.dark-mode textarea {
+    background: #333333;
+    color: #dddddd;
+
+    border-color: #555555;
+}
+
+.dark-mode input::placeholder,
+.dark-mode textarea::placeholder {
+    color: #aaaaaa;
+}
+
+/* مناسب للموبايل */
+
+@media (max-width: 600px) {
+
+    .card {
+        width: 85%;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    h3 {
+        font-size: 21px;
+    }
+
+    input,
+    textarea {
+        width: 90%;
+    }
+
+    button {
+        margin: 5px;
+    }
+}
